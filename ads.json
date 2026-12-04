@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-19",
+  "updated_at": "2026-12-04",
   "top_ad": {
     "id": "jojocode-codex-relay",
     "type": "sponsor",
@@ -107,6 +107,17 @@
       "expires_at": "2026-12-01",
       "preset": {"id":"cccccc-api","name":"ccccccAPI","baseUrl":"https://dzhsmartai.com/v1","protocol":"responses","model":"","websiteUrl":"https://dzhsmartai.com","apiKeyUrl":"https://dzhsmartai.com/register?promo=CODEXPLUSPLUS"},
       "highlights": ["量贩式定价", "主流模型全覆盖", "兼容 OpenAI 接口", "注册送 1 美元"]
+    },
+    {
+      "id": "deepsider-api",
+      "type": "sponsor",
+      "title": "DeepSider API",
+      "description": "一站式接入 GPT、Claude、Gemini、DeepSeek 等全球主流模型 API。采用大厂官方渠道，非号池、非逆向。调用价格低至官方定价 2.9 折。支持实时用量监控，消费透明、用量清晰，助你以更低成本轻松调用 AI。",
+      "url": "https://www.deepsiderapi.com/?utm_source=codexplus",
+      "image": "https://ads.codexpp.cc/images/sponsor-deepsider-api.jpg",
+      "expires_at": "2027-01-04",
+      "preset": {"id":"deepsider-api","name":"DeepSider API","baseUrl":"https://www.deepsiderapi.com/v1","protocol":"responses","model":"","websiteUrl":"https://www.deepsiderapi.com/?utm_source=codexplus","apiKeyUrl":"https://www.deepsiderapi.com/?utm_source=codexplus"},
+      "highlights": ["非号池、非逆向", "低至官方 2.9 折", "大厂官方渠道", "实时用量监控"]
     }
   ]
 }
