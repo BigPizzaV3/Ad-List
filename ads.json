@@ -152,6 +152,30 @@
       ]
     },
     {
+      "id": "dzhsmartai",
+      "type": "sponsor",
+      "title": "ccccccAPI",
+      "description": "ccccccAPI 量贩式中转站，专注服务开发者与企业：ChatGPT、Claude、Kimi、Grok、Gemini 等主流模型基本全覆盖，一个 API Key、一套兼容 OpenAI 的接口，改一行 base_url 就能自由切换，不用再分别注册、分别充值。通过专属链接注册即得 1 美元使用额度。",
+      "url": "https://dzhsmartai.com/register?promo=CODEXPLUSPLUS",
+      "image": "https://ads.codexpp.cc/images/sponsor-dzhsmartai-v2.jpg",
+      "expires_at": "2027-01-05",
+      "preset": {
+        "id": "cccccc-api",
+        "name": "ccccccAPI",
+        "baseUrl": "https://dzhsmartai.com/v1",
+        "protocol": "responses",
+        "model": "",
+        "websiteUrl": "https://dzhsmartai.com",
+        "apiKeyUrl": "https://dzhsmartai.com/register?promo=CODEXPLUSPLUS"
+      },
+      "highlights": [
+        "量贩式定价",
+        "主流模型全覆盖",
+        "兼容 OpenAI 接口",
+        "注册送 1 美元"
+      ]
+    },
+    {
       "id": "deepsider-api",
       "type": "sponsor",
       "title": "DeepSider API",
