@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "top_ad": {
     "id": "jojocode-codex-relay",
     "type": "sponsor",
@@ -9,8 +9,21 @@
     "url": "https://jojocode.com/",
     "image": "https://ads.codexpp.cc/images/jojo-banner-v3.png",
     "expires_at": "2029-06-15",
-    "preset": {"id":"jojocode-max","name":"JOJO Code","baseUrl":"https://max2.jojocode.com/v1","protocol":"responses","model":"","websiteUrl":"https://max2.jojocode.com/","apiKeyUrl":"https://max2.jojocode.com/"},
-    "highlights": ["价格划算", "稳定接入", "高缓存命中", "支持包月套餐"]
+    "preset": {
+      "id": "jojocode-max",
+      "name": "JOJO Code",
+      "baseUrl": "https://max2.jojocode.com/v1",
+      "protocol": "responses",
+      "model": "",
+      "websiteUrl": "https://max2.jojocode.com/",
+      "apiKeyUrl": "https://max2.jojocode.com/"
+    },
+    "highlights": [
+      "价格划算",
+      "稳定接入",
+      "高缓存命中",
+      "支持包月套餐"
+    ]
   },
   "ads": [
     {
@@ -21,8 +34,21 @@
       "url": "https://vegaapi.com/",
       "image": "https://ads.codexpp.cc/images/sponsor-vegaapi.png",
       "expires_at": "2027-03-18",
-      "preset": {"id":"vegaapi","name":"VegaAPI","baseUrl":"https://vegaapi.com/v1","protocol":"responses","model":"","websiteUrl":"https://vegaapi.com","apiKeyUrl":"https://vegaapi.com/register"},
-      "highlights": ["GPT Plus 不降智", "一个 Key 多模型", "按量计费", "10 元起充"]
+      "preset": {
+        "id": "vegaapi",
+        "name": "VegaAPI",
+        "baseUrl": "https://vegaapi.com/v1",
+        "protocol": "responses",
+        "model": "",
+        "websiteUrl": "https://vegaapi.com",
+        "apiKeyUrl": "https://vegaapi.com/register"
+      },
+      "highlights": [
+        "GPT Plus 不降智",
+        "一个 Key 多模型",
+        "按量计费",
+        "10 元起充"
+      ]
     },
     {
       "id": "runapi-openrouter-alternative",
@@ -32,8 +58,20 @@
       "url": "https://runapi.host/register?aff=AWJq",
       "image": "https://ads.codexpp.cc/images/sponsor-runapi.png",
       "expires_at": "2026-12-07",
-      "preset": {"id":"runapi","name":"RunAPI","baseUrl":"https://runapi.host/v1","protocol":"responses","model":"gpt-5.5","websiteUrl":"https://runapi.host","apiKeyUrl":"https://runapi.host"},
-      "highlights": ["150+ 主流模型", "低至 1 折", "兼容 Claude Code"]
+      "preset": {
+        "id": "runapi",
+        "name": "RunAPI",
+        "baseUrl": "https://runapi.host/v1",
+        "protocol": "responses",
+        "model": "gpt-5.5",
+        "websiteUrl": "https://runapi.host",
+        "apiKeyUrl": "https://runapi.host"
+      },
+      "highlights": [
+        "150+ 主流模型",
+        "低至 1 折",
+        "兼容 Claude Code"
+      ]
     },
     {
       "id": "apikey-fun-ai-relay",
@@ -43,28 +81,21 @@
       "url": "https://apikey.fan/register?aff=CODEX",
       "image": "https://ads.codexpp.cc/images/sponsor-apikey-fun.png",
       "expires_at": "2026-12-22",
-      "preset": {"id":"apikeyfun","name":"APIKEY.FUN","baseUrl":"https://api.apikey.fan/v1","protocol":"responses","model":"gpt-5.5","modelList":["gpt-5.5"],"websiteUrl":"https://apikey.fan"},
-      "highlights": ["Claude / OpenAI / Gemini", "低至官方 7%"]
-    },
-    {
-      "id": "fenno-ai",
-      "type": "sponsor",
-      "title": "FennoAI",
-      "description": "FennoAI 是稳定、高效的 API 中转服务商，兼容 OpenAI 及 Anthropic 协议，可灵活接入 Codex、Claude Code、OpenCode 等主流编程工具，支持公对公结算、开票。",
-      "url": "https://api.fenno.ai/s/ZZM7",
-      "image": "https://ads.codexpp.cc/images/sponsor-fenno-ai.png",
-      "expires_at": "2026-11-27",
-      "highlights": ["兼容 OpenAI / Anthropic 协议", "企业级稳定性", "支持开票"]
-    },
-    {
-      "id": "qiniu-ai",
-      "type": "sponsor",
-      "title": "七牛云",
-      "description": "七牛云 AI 是七牛云（02567.HK）旗下企业级大模型 MaaS 平台，可一站式调用全球 150 多个主流模型，兼容全球主流模型厂商协议，覆盖文本、图像、音频、视频、文件处理等全模态能力。",
-      "url": "https://s.qiniu.com/7zUJri",
-      "image": "https://ads.codexpp.cc/images/sponsor-qiniu-ai.png",
-      "expires_at": "2026-11-27",
-      "highlights": ["150+ 主流模型", "企业级 MaaS", "全模态能力"]
+      "preset": {
+        "id": "apikeyfun",
+        "name": "APIKEY.FUN",
+        "baseUrl": "https://api.apikey.fan/v1",
+        "protocol": "responses",
+        "model": "gpt-5.5",
+        "modelList": [
+          "gpt-5.5"
+        ],
+        "websiteUrl": "https://apikey.fan"
+      },
+      "highlights": [
+        "Claude / OpenAI / Gemini",
+        "低至官方 7%"
+      ]
     },
     {
       "id": "baikewei-ai",
@@ -74,7 +105,11 @@
       "url": "https://cn.hb-api.online/register?aff=8KA2ZKWNHND8",
       "image": "https://ads.codexpp.cc/images/sponsor-baikewei-ai.jpg",
       "expires_at": "2026-12-16",
-      "highlights": ["一站式接入", "稳定中转", "灵活计费"]
+      "highlights": [
+        "一站式接入",
+        "稳定中转",
+        "灵活计费"
+      ]
     },
     {
       "id": "tokenmy-ai-gateway",
@@ -84,8 +119,21 @@
       "url": "https://agent.tokenmy.ai/portal/register.html?ref=HUBsMQ1eOJ",
       "image": "https://ads.codexpp.cc/images/sponsor-tokenmy.png",
       "expires_at": "2026-12-20",
-      "preset": {"id":"tokenmy","name":"TokenMy","baseUrl":"https://agent.tokenmy.ai/v1","protocol":"responses","model":"","websiteUrl":"https://agent.tokenmy.ai","apiKeyUrl":"https://agent.tokenmy.ai/portal/register.html?ref=HUBsMQ1eOJ"},
-      "highlights": ["统一 AI 模型网关", "覆盖对话 / 生图 / 视频 / 音乐", "按量计费与用量监控", "支持代理与推广"]
+      "preset": {
+        "id": "tokenmy",
+        "name": "TokenMy",
+        "baseUrl": "https://agent.tokenmy.ai/v1",
+        "protocol": "responses",
+        "model": "",
+        "websiteUrl": "https://agent.tokenmy.ai",
+        "apiKeyUrl": "https://agent.tokenmy.ai/portal/register.html?ref=HUBsMQ1eOJ"
+      },
+      "highlights": [
+        "统一 AI 模型网关",
+        "覆盖对话 / 生图 / 视频 / 音乐",
+        "按量计费与用量监控",
+        "支持代理与推广"
+      ]
     },
     {
       "id": "apinebula-ai-relay",
@@ -95,18 +143,13 @@
       "url": "https://apinebula.ai/ref/IiCBg1nu",
       "image": "https://ads.codexpp.cc/images/sponsor-apinebula.png",
       "expires_at": "2026-12-15",
-      "highlights": ["Claude / GPT / Gemini 满血模型", "低至 1 折起", "企业级高并发", "对公打款与开票", "PLUSPLUS 码九折"]
-    },
-    {
-      "id": "dzhsmartai",
-      "type": "sponsor",
-      "title": "ccccccAPI",
-      "description": "ccccccAPI 量贩式中转站，专注服务开发者与企业：ChatGPT、Claude、Kimi、Grok、Gemini 等主流模型基本全覆盖，一个 API Key、一套兼容 OpenAI 的接口，改一行 base_url 就能自由切换，不用再分别注册、分别充值。通过专属链接注册即得 1 美元使用额度。",
-      "url": "https://dzhsmartai.com/register?promo=CODEXPLUSPLUS",
-      "image": "https://ads.codexpp.cc/images/sponsor-dzhsmartai.jpg",
-      "expires_at": "2026-12-01",
-      "preset": {"id":"cccccc-api","name":"ccccccAPI","baseUrl":"https://dzhsmartai.com/v1","protocol":"responses","model":"","websiteUrl":"https://dzhsmartai.com","apiKeyUrl":"https://dzhsmartai.com/register?promo=CODEXPLUSPLUS"},
-      "highlights": ["量贩式定价", "主流模型全覆盖", "兼容 OpenAI 接口", "注册送 1 美元"]
+      "highlights": [
+        "Claude / GPT / Gemini 满血模型",
+        "低至 1 折起",
+        "企业级高并发",
+        "对公打款与开票",
+        "PLUSPLUS 码九折"
+      ]
     },
     {
       "id": "deepsider-api",
@@ -116,8 +159,21 @@
       "url": "https://www.deepsiderapi.com/?utm_source=codexplus",
       "image": "https://ads.codexpp.cc/images/sponsor-deepsider-api.jpg",
       "expires_at": "2027-01-04",
-      "preset": {"id":"deepsider-api","name":"DeepSider API","baseUrl":"https://www.deepsiderapi.com/v1","protocol":"responses","model":"","websiteUrl":"https://www.deepsiderapi.com/?utm_source=codexplus","apiKeyUrl":"https://www.deepsiderapi.com/?utm_source=codexplus"},
-      "highlights": ["非号池、非逆向", "低至官方 2.9 折", "大厂官方渠道", "实时用量监控"]
+      "preset": {
+        "id": "deepsider-api",
+        "name": "DeepSider API",
+        "baseUrl": "https://www.deepsiderapi.com/v1",
+        "protocol": "responses",
+        "model": "",
+        "websiteUrl": "https://www.deepsiderapi.com/?utm_source=codexplus",
+        "apiKeyUrl": "https://www.deepsiderapi.com/?utm_source=codexplus"
+      },
+      "highlights": [
+        "非号池、非逆向",
+        "低至官方 2.9 折",
+        "大厂官方渠道",
+        "实时用量监控"
+      ]
     }
   ]
 }
