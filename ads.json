@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-07",
   "top_ad": {
     "id": "jojocode-codex-relay",
     "type": "sponsor",
@@ -197,6 +197,29 @@
         "低至官方 2.9 折",
         "大厂官方渠道",
         "实时用量监控"
+      ]
+    },
+    {
+      "id": "mxouai",
+      "type": "sponsor",
+      "title": "1元中转",
+      "description": "1元中转专注低价 GPT API 中转，模型保真可查。7x24小时高可用，适合日常写代码、反复调试，也适合需要持续调用 GPT 的线上应用。",
+      "url": "https://www.mxouai.com/register?aff=UMWL33UGJEG7",
+      "image": "https://ads.codexpp.cc/images/sponsor-mxouai.png",
+      "expires_at": "2027-01-07",
+      "preset": {
+        "id": "mxouai",
+        "name": "1元中转",
+        "baseUrl": "https://www.mxouai.com/v1",
+        "protocol": "responses",
+        "model": "",
+        "websiteUrl": "https://www.mxouai.com",
+        "apiKeyUrl": "https://www.mxouai.com/register?aff=UMWL33UGJEG7"
+      },
+      "highlights": [
+        "低价 GPT API 中转",
+        "模型保真可查",
+        "7x24 小时高可用"
       ]
     }
   ]
