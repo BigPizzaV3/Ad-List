@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "top_ad": {
     "id": "jojocode-codex-relay",
     "type": "sponsor",
@@ -89,7 +89,7 @@
         "protocol": "responses",
         "model": "gpt-5.5",
         "websiteUrl": "https://runapi.host",
-        "apiKeyUrl": "https://runapi.host"
+        "apiKeyUrl": "https://runapi.host/register?aff=AWJq"
       },
       "highlights": [
         "150+ 主流模型",
@@ -114,7 +114,8 @@
         "modelList": [
           "gpt-5.5"
         ],
-        "websiteUrl": "https://apikey.fan"
+        "websiteUrl": "https://apikey.fan",
+        "apiKeyUrl": "https://apikey.fan/register?aff=CODEX"
       },
       "highlights": [
         "Claude / OpenAI / Gemini",
@@ -133,7 +134,16 @@
         "一站式接入",
         "稳定中转",
         "灵活计费"
-      ]
+      ],
+      "preset": {
+        "id": "baikewei-ai",
+        "name": "百可为AI",
+        "baseUrl": "https://cn.hb-api.online/v1",
+        "protocol": "responses",
+        "model": "",
+        "websiteUrl": "https://cn.hb-api.online",
+        "apiKeyUrl": "https://cn.hb-api.online/register?aff=8KA2ZKWNHND8"
+      }
     },
     {
       "id": "tokenmy-ai-gateway",
@@ -173,7 +183,16 @@
         "企业级高并发",
         "对公打款与开票",
         "PLUSPLUS 码九折"
-      ]
+      ],
+      "preset": {
+        "id": "apinebula",
+        "name": "APINEBULA",
+        "baseUrl": "https://apinebula.ai/v1",
+        "protocol": "responses",
+        "model": "",
+        "websiteUrl": "https://apinebula.ai",
+        "apiKeyUrl": "https://apinebula.ai/ref/IiCBg1nu"
+      }
     },
     {
       "id": "dzhsmartai",
